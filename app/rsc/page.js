@@ -102,6 +102,42 @@ page.jsx (RSC) 🟢
    * eachPostCard has children
    * one is a wrapped inside of a suspense boudnary - that is called postUSer
    * one is postWithMatkDown that is not wrapped in a susspense boundary !
+   * client er vitore ekta server component o thakte pare
+   * postuser and postwith markdown doe not have useClient
+   * there can be a server components insode of client components but they cannot be imported !
+   * postCard - in the form of children -
+   *
+   * in another scnario 0 they are not as children
+   * they are imported - these two server components and put on the component that is a useClient
+   * CLIENT COMPONENT ER VITROE SERVER COMPONENT IMPORT KORTE Parbena !
+   * jodi kori -
+   * ei kaaj korar jonno abar server er kache jete hobe which is not possible !
+   *   client theke server e jaoa jabe na
+   * render e first server and second client - it cannot make the round trips !
+   * can be as children
+   * children component is a children prop
+   *
+   * so placeholder placed at postCard in the server - as it is a client -
+   * but inside its children the suspense and markdoen is server and so it is rendered there !
+   * client component er props kivabe render hobe eitar dharona nai
+   * CLIENT COMPOENT ER PROPS KIVABE RENDER HOBE EITAR CLIENT COMPONENT ER DHARONA NAI - it jsut knows something is there
+   *
+   * Third scenaio
+   * Just LIKE SERVER in CLIENT children props -
+   * SERVER comps can also be passed as their own props inside of the client componetns
+   * but cannot be imported !
+   *
+   * fourth -
+   * server component e client import - somvob - placeholder
+   *
+   */
+}
+
+{
+  /**
+   * client comp - server nite chaile children or props
+   * we will not import
+   * browser will never have a server comp
    *
    */
 }
