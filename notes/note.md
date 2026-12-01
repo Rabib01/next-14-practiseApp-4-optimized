@@ -44,3 +44,55 @@ create a separate file for context provider and Context(export const ThemeContex
 
 React tree
 make sure that they are mostly in the leafnode of the react tree - example buttons in react tree
+serializable - server to client composition props passing
+server - client props passing - no jsx - no functions - no clients
+serialize kora jacchena - FETCH DATA ON CLIENT
+
+### interleaving server and client components
+
+age video te kora hoise - how server and client and server inside client works !
+client er pet e thakte pare or passed as props - cannot import server in clients.
+it is not just the client that dies not know how their childrens are rendered or even what they are
+themeProvider is a client component - however server components will not be able to use its context !
+
+## Images
+
+must have alt tags
+width - ditei hobe - required props - witdth height src alt
+div - 1000 x 500 px - image width how ? - do a static import -
+do a static react import - can put in that div Image src -{static_imported_image}
+gives us a custom url when we open image in a new tab
+div - choto - overflow - hidden - fill prop of Image = true and parent div has overflow
+also make use of object-contain or object-cover on tailwind of Image component
+Most OF the Time USe Static Imports for local imports
+for url imports of image - from a different website - bahirer theke image ana onek risky - not a good strategy
+must configure in nextjs config file
+Take help from docs for syntax and code of module imports and configure the hostname
+restart server as the config file has changed !
+fill diye parent div ja mon chai dite parbo h-xxx w-xxx
+loader prop !
+![alt text](Screenshot%20from%202026-12-01%2015-49-32.png)
+loader use korle use server use kora lagbe !
+sizes - different breakpoints er jonno !
+sizes is automaticall responsive
+![alt text](Screenshot%20from%202026-12-01%2015-52-37.png)
+props er maddhome use kortese instad of using it inside of HTML
+priority - true - lazy loading and preloaded
+LCP - contentful paint - first content that a person sees when they enter a website !
+sob lazy load korte gele site slow hoye javbe
+placeholder image - blurry image - skeleton image - empty of blurry or data:image:
+![alt text](/notes/Screenshot%20from%202026-12-01%2015-57-08.png)
+![alt text](/notes/Screenshot%20from%202026-12-01%2015-58-35.png)
+styled componts - makes good for organiation - but app becomes slow !
+
+client image o create kora jabe <MyImage> - part of onLoading
+dont use lazy use loading = lazy
+unoptimized - for some images - sees the full image in raw hd format
+can also use regex
+can keep images in our own servers and use domains:[]
+use a loader.js file in case we want it to be done within suspense !
+if you know the expected device of users - use deviceSizes :[] or imageSize:[]
+formats - default - webp or avif - 20% longer to encode - 20% compressed
+images can also be cached 1
+disableStaticImages
+theme obujai detect kore light and dark image o cerate kora jabe !
