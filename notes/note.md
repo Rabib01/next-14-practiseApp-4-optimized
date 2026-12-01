@@ -96,3 +96,32 @@ formats - default - webp or avif - 20% longer to encode - 20% compressed
 images can also be cached 1
 disableStaticImages
 theme obujai detect kore light and dark image o cerate kora jabe !
+
+## Font optimization
+
+all of them s inside next/font
+next library
+on root layout file
+
+```javascript
+import { Roboto } from "next/font/google";
+
+const roboto = Roboto({
+  subsets: ["latin"],
+  display: "swap",
+  weight: "400",
+});
+
+//   html
+classname={roboto.className}
+```
+
+always try to use variable fonts
+variable fonts - weights are not needed
+use array for multiple font weights
+font name with spave Roboto Mono use underscore - Roboto_Mono
+use next/font/local for fonts that are not on google or customized fonts
+![alt text](/notes/Screenshot%20from%202026-12-01%2016-54-51.png)
+for multiple fonts
+![alt text](/notes/Screenshot%20from%202026-12-01%2016-55-41.png)
+Preloaing - for fonts - dont need to understand this shit - for now !
