@@ -71,16 +71,21 @@ Take help from docs for syntax and code of module imports and configure the host
 restart server as the config file has changed !
 fill diye parent div ja mon chai dite parbo h-xxx w-xxx
 loader prop !
+
 ![alt text](Screenshot%20from%202026-12-01%2015-49-32.png)
+
 loader use korle use server use kora lagbe !
 sizes - different breakpoints er jonno !
 sizes is automaticall responsive
+
 ![alt text](Screenshot%20from%202026-12-01%2015-52-37.png)
+
 props er maddhome use kortese instad of using it inside of HTML
 priority - true - lazy loading and preloaded
 LCP - contentful paint - first content that a person sees when they enter a website !
 sob lazy load korte gele site slow hoye javbe
 placeholder image - blurry image - skeleton image - empty of blurry or data:image:
+
 ![alt text](/notes/Screenshot%20from%202026-12-01%2015-57-08.png)
 ![alt text](/notes/Screenshot%20from%202026-12-01%2015-58-35.png)
 styled componts - makes good for organiation - but app becomes slow !
@@ -121,7 +126,200 @@ variable fonts - weights are not needed
 use array for multiple font weights
 font name with spave Roboto Mono use underscore - Roboto_Mono
 use next/font/local for fonts that are not on google or customized fonts
+
 ![alt text](/notes/Screenshot%20from%202026-12-01%2016-54-51.png)
+
 for multiple fonts
+
 ![alt text](/notes/Screenshot%20from%202026-12-01%2016-55-41.png)
+
 Preloaing - for fonts - dont need to understand this shit - for now !
+
+---
+
+## MetaData
+
+Both static and dynamic metadata
+changing metaData according to particular blog posts
+
+![alt text](/notes/metaData/Screenshot%20from%202026-12-02%2008-30-51.png)
+
+![alt text](/notes/metaData/Screenshot%20from%202026-12-02%2008-33-47.png)
+
+![alt text](/notes/metaData/Screenshot%20from%202026-12-02%2008-35-06.png)
+
+to do it dynamically- generate meta data function
+
+![alt text](/notes/metaData/Screenshot%20from%202026-12-02%2008-37-17.png)
+
+params - route parameter
+searchParams ?= ....
+const id = params.id - [id] > page.jsx
+openGraph - for image generation metadata
+
+![alt text](/notes/metaData/Screenshot%20from%202026-12-02%2008-37-17.png)
+
+parent - jodi dorkar hoi
+parent metadata k extend korar jonno eita use kora hoitese
+
+![alt text](/notes/metaData/Screenshot%20from%202026-12-02%2008-42-16.png)
+
+joto bar khushi fetch kora jjabe - memoization and deduplication
+
+---
+
+### file based metadata
+
+not congif based !
+nothing important -
+
+![alt text](image.png)
+
+sundor moto kore header portion e bohse jabe
+
+metaData gets overwritten
+
+dynamic open graph images on diffeernt pages
+
+will have on the server side
+
+api>og>route.jsx>GET()>
+
+![alt text](./image-2.png)
+
+for working with tailwind
+
+![alt text](image-3.png)
+
+just remove the styles later
+
+![alt text](image-4.png)
+
+To put this in metaDAta
+another trick for this is that instead of hard coding the url we can create a KONSTANT on the NEXT_PUBLIC_URL= loclhost/3000 instead of hardcoding this
+site domain hosting dile oikhane amare domain boshe jabe !
+
+![alt text](image-5.png)
+
+go to vercel playground for practise if you want
+
+search params er moddhe dynamic kora -
+
+![alt text](image-6.png)
+
+![alt text](image-9.png)
+
+![alt text](image-7.png)
+
+Map.prototype.has() checks for the existence of a key and not its value
+
+dynamic title generation based on the search parameter
+
+![alt text](image-10.png)
+![alt text](image-11.png)
+
+This was a dynamic title
+
+---
+
+## Static Images
+
+BE AWARE OF KEEPING FILES IN THE PUBLIC FOLDER
+AS THEY ARE GOING TO BE AVAILABE ON localhost/fileName.extension part
+DO NOT PUT SENSITIVE INFORMATION THERE
+CANNOT SAFELY CACHE
+DOES NOT NEED ANYTHING LIKE .... can only use / to access
+
+![alt text](image-12.png)
+
+---
+
+## lazy loading
+
+![alt text](image-13.png)
+
+just like raw react
+/about - server and client comps
+lazy loading dynamic kora !
+modal window - client comp - not all users will click - so we implement lazy loading and defer here -
+
+![alt text](image-14.png)
+
+![alt text](image-15.png)
+
+understand the code only when you need to
+dynamic is a combination of react.lazy() and suspense
+ssr:false -
+
+![alt text](image-16.png)
+
+server e pre-render korte chai na for a client component - ssr : false
+only rendered on browser
+
+![alt text](image-17.png)
+
+serverComp - dynamically - server comp will not be dynamically loaded - client comps will be dynamically loaded
+
+loading a third party library on demand dynamically and using lazy loading
+
+![alt text](image-19.png)
+
+custom loading component
+
+![alt text](image-20.png)
+
+they can also be named exports
+
+![alt text](image-21.png)
+
+just use the import function
+
+---
+
+## third party libraries
+
+![alt text](image-22.png)
+
+like GM4 and google maps
+
+install first
+
+![alt text](image-23.png)
+
+has google tag manager - do not put that in the header - use the next js recomended way inside of tnextjs to use ag manager in the layout file
+
+![alt text](image-24.png)
+
+![alt text](image-25.png)
+
+![alt text](image-26.png)
+
+dont forget about gtm id
+
+![alt text](image-28.png)
+
+![alt text](image-29.png)
+
+for tracking events - create custom client components for the buttons
+
+![alt text](image-30.png)
+
+![alt text](image-31.png)
+
+for GTM4
+
+![alt text](image-32.png)
+
+![alt text](image-33.png)
+
+for google maps
+
+![alt text](image-34.png)
+
+![alt text](image-35.png)
+
+![alt text](image-36.png)
+
+for youtbe embed
+
+![alt text](image-37.png)
